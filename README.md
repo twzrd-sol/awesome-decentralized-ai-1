@@ -20,16 +20,14 @@ A well organized repository of projects, papers, and other resources related to 
 *
 
 ## Agents
-*
-*
+* [TWZRD Agent Intel](https://intel.twzrd.xyz) - Verifiable trust receipts for Solana AI agents; MCP-native identity verification for autonomous agent systems.
 
 ## Marketplaces
 * [Vanna AI](https://www.vana.org/) - The first network for user-owned data
 * [Ocean Protocol](https://oceanprotocol.com/) - Marketplace for curating, selling and buying datasets.
 
 ## Verifiability
-*
-*
+* [TWZRD Agent Intel](https://intel.twzrd.xyz) - Cryptographically signed `twzrd.receipt.v5` attestations proving agent wallet identity and on-chain trust score; structurally similar to W3C Verifiable Credentials for AI agents.
 
 ## Privacy
 * [Oasis Labs](https://www.oasislabs.com/) - Safeguard privacy and confidentiality for responsible use of data.
